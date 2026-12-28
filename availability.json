@@ -1,13 +1,8 @@
 {
   "_comment": "AUTO-GENERATED from the Google Sheets bookings file by the sheets-sync action. Manual edits here will be overwritten on the next run — update the Google Sheet instead.",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "cabins": {
     "makiling": [
-      {
-        "start": "2026-11-26",
-        "end": "2026-11-27",
-        "note": "from sheet"
-      },
       {
         "start": "2026-11-28",
         "end": "2026-11-29",
@@ -125,11 +120,6 @@
       }
     ],
     "sembrano": [
-      {
-        "start": "2026-11-26",
-        "end": "2026-11-27",
-        "note": "from sheet"
-      },
       {
         "start": "2026-11-28",
         "end": "2026-11-29",
